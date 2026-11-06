@@ -3,7 +3,7 @@
 An advanced, non-conversational document intelligence and analytics platform for processing corporate sustainability reports. This research prototype uses Multimodal Knowledge Graphs (MMKG) and Retrieval-Augmented Generation (RAG) to extract, structure, and analyze sustainability metrics (KPIs, targets, emissions) with full evidence provenance.
 
 ## ⚠️ Core Design Principle
-**This is NOT a chatbot.** There is no conversational interface. The system is designed as a structured analytics dashboard that processes reports into a graph database and performs deterministic reasoning (gap analysis, trend detection, cross-modal consistency checking) on top of the extracted facts.
+The system is designed as a structured analytics dashboard that processes reports into a graph database and performs deterministic reasoning (gap analysis, trend detection, cross-modal consistency checking) on top of the extracted facts.
 
 ## Features
 - **Multimodal Extraction**: Parses text, tables, and images from PDFs.
